@@ -171,7 +171,7 @@ typing-inspection==0.4.2
 urllib3==2.6.3
 uvicorn==0.41.0
 uvloop==0.22.1
-vllm==0.17.0
+vllm @ https://github.com/vllm-project/vllm/releases/download/v0.17.0/vllm-0.17.0+cu130-cp38-abi3-manylinux_2_35_x86_64.whl
 watchfiles==1.1.1
 websockets==16.0
 xgrammar==0.1.29
